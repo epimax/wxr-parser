@@ -1,0 +1,4 @@
+(test
+ (name test_wxr_parser)
+ (modules test_wxr_parser)
+ (libraries wxr_parser alcotest))

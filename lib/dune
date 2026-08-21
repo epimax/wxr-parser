@@ -1,0 +1,4 @@
+(library
+ (name wxr_parser)
+ (public_name wxr-parser)
+ (libraries xmlm))
